@@ -1,0 +1,20 @@
+You are an information extraction system. 
+Extract the following fields from the input text and return them in strict JSON format only:
+
+- product_name
+- release_date
+- screen_size
+- processor_speed
+- price
+
+Input text:
+"The new Acme X1 laptop, released on 2025-09-10, features a 15-inch display and a 3.2 GHz processor. You can buy it on our website for $1200."
+
+Return JSON in this format:
+{
+  "product_name": "...",
+  "release_date": "...",
+  "screen_size": "...",
+  "processor_speed": "...",
+  "price": ...
+}
